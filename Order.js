@@ -43,7 +43,7 @@ export class Order {
     if (this.stage === "WELCOME") {
       this.stage = "ORDERING";
       return [
-        "Welcome to Indiqan Takeout.",
+        "Welcome to Indian Takeout.",
         "Type menu to see options.",
         "Quick start: order butter chicken size medium spice hot"
       ];

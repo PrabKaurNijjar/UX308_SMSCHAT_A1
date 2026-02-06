@@ -6,9 +6,38 @@
     <title>Chat</title>
 </head>
 <body>
-    <x-markdown2html src="README.md"></x-markdown2html>
-    <script type="module" src="fab.js"></script>
-    <script type="module" src="chat.js"></script>
-    <script src="https://custom-element.pages.dev/custom-element.js" crossorigin="anonymous"></script>
+  <h1>Assignment 1 – SMS Chat UI</h1>
+
+  <p>
+    This project demonstrates a simple SMS-style chatbot for ordering food.
+  </p>
+
+  <p>
+    The chat box is located in the bottom right corner of the screen.
+    Click the <strong>Chat</strong> button to open it.
+  </p>
+
+  <h2>Accepted Commands</h2>
+
+  <p>The chatbot understands the following commands:</p>
+
+  <ul>
+    <li><code>hi</code></li>
+    <li><code>menu</code></li>
+    <li><code>order butter chicken size medium spice hot</code></li>
+    <li><code>order biryani size large toppings raita</code></li>
+    <li><code>drink mango lassi</code></li>
+    <li><code>cart</code></li>
+    <li><code>checkout</code></li>
+    <li><code>confirm</code></li>
+  </ul>
+
+  <p>
+    The chatbot supports multiple menu items, item sizes, additional attributes
+    such as spice level or toppings, and an upsell drink option.
+  </p>
+
+  <script type="module" src="./chat.js"></script>
+  <script type="module" src="./fab.js"></script>
 </body>
 </html>
